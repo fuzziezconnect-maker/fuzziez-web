@@ -269,3 +269,6 @@ h2 {
   font-weight: 700;
   color: var(--navy);
 }
+.service-block.reverse .service-media {
+  order: 0;
+}

@@ -40,6 +40,10 @@ body {
   text-decoration: none;
 }
 
+.brand-accent {
+  color: var(--coral);
+}
+
 .nav { display: flex; gap: 1.25rem; align-items: center; }
 .nav a { color: var(--charcoal); text-decoration: none; font-weight: 500; font-size: 0.95rem; }
 

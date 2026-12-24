@@ -210,3 +210,62 @@ h2 {
   .reveal { opacity: 1; transform: none; transition: none; }
   html { scroll-behavior: auto; }
 }
+/* Catálogo */
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.product-card {
+  background: var(--sand);
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-img {
+  aspect-ratio: 4 / 3;
+  background: var(--pink);
+  color: var(--charcoal);
+  display: grid;
+  place-items: center;
+  font-weight: 600;
+}
+
+.product-img.alt {
+  background: var(--teal);
+  color: var(--cream);
+}
+
+.product-info {
+  padding: 1.25rem 1.5rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.product-info h3 {
+  margin: 0.25rem 0 0;
+  color: var(--navy);
+}
+
+.product-info p {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.product-footer {
+  margin-top: auto;
+  padding-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price {
+  font-weight: 700;
+  color: var(--navy);
+}

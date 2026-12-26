@@ -321,3 +321,14 @@ h2 {
   background: var(--pink);
   color: var(--navy);
 }
+.catalog-page .section.hero h1 {
+  margin-bottom: 1.15rem;
+}
+
+.catalog-page .section.hero .lead {
+  margin-bottom: 2rem;
+}
+
+.catalog-page .section.hero {
+  padding-bottom: 2.75rem;
+}

@@ -566,3 +566,8 @@ h2 {
   background: rgba(255, 255, 255, 0.78) !important;
   color: var(--navy, #1d2939) !important;
 }
+/* Separa el botón del párrafo en el hero de index.html */
+.hero .btn-primary,
+.hero .cta-actions {
+  margin-top: 2rem; /* súbelo a 2.5rem o 3rem si lo quieres más abajo */
+}

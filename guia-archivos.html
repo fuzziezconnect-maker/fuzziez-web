@@ -21,49 +21,111 @@
 
   <main class="catalog-page">
     <section class="section hero reveal">
-      <p class="eyebrow">Servicio 01 · Guía técnica</p>
+      <p class="eyebrow">Servicio 01 · Infografía de envío</p>
       <h1>Cómo preparar tu archivo 3D para fuzzie<span class="brand-accent">z</span>.</h1>
       <p class="lead">
-        Revisa estos puntos antes de enviarnos tu modelo para cotizar más rápido y evitar piezas frágiles o desfasadas.
+        Elige de dónde viene tu modelo para ver exactamente qué revisar antes de cotizar.
       </p>
+
+      <!-- Selector de 2 rutas -->
+      <div class="route-switch" role="tablist" aria-label="Origen del archivo 3D">
+        <button type="button" class="route-btn is-active" data-route="makerworld" role="tab" aria-selected="true">
+          <span class="route-badge">Opción A</span>
+          <strong>Archivos de MakerWorld</strong>
+          <small>Perfiles listos, .3MF de Bambu / MakerWorld</small>
+        </button>
+
+        <button type="button" class="route-btn" data-route="software" role="tab" aria-selected="false">
+          <span class="route-badge">Opción B</span>
+          <strong>Archivos desde otro software</strong>
+          <small>Fusion, Blender, SolidWorks, CAD o .STL</small>
+        </button>
+      </div>
     </section>
 
-    <section class="section">
-      <div class="story-grid">
-        <article class="card reveal">
-          <span class="step">01</span>
-          <h3>Extensiones recomendadas</h3>
-          <p><strong>.3MF</strong> (ideal: guarda escala y unidades), <strong>.STL</strong> para mallas estándar o <strong>.STEP</strong> si requiere ajustes geométricos.</p>
-        </article>
-        <article class="card reveal">
-          <span class="step">02</span>
-          <h3>Altura de capa</h3>
-          <p><strong>0.20 mm</strong> equilibrado, <strong>0.12–0.16 mm</strong> para detalle fino y <strong>0.28 mm</strong> para piezas grandes o de prueba.</p>
-        </article>
-        <article class="card reveal">
-          <span class="step">03</span>
-          <h3>Relleno (infill)</h3>
-          <p><strong>15–20%</strong> decorativo, <strong>30–50%</strong> funcional y <strong>80–100%</strong> si soportará carga o impacto.</p>
-        </article>
-        <article class="card reveal">
-          <span class="step">04</span>
-          <h3>Tolerancias y ensambles</h3>
-          <p>Deja <strong>0.2–0.4 mm</strong> de holgura en piezas que embonan y cuida espesores mínimos según tu boquilla.</p>
-        </article>
-        <article class="card reveal">
-          <span class="step">05</span>
-          <h3>Filamentos</h3>
-          <p><strong>PLA / PLA Pro</strong> para interiores y estética; consulta disponibilidad de otros materiales según temperatura o uso.</p>
-        </article>
-        <article class="card reveal">
-          <span class="step">06</span>
-          <h3>Checklist de envío</h3>
-          <p>Malla cerrada (sin huecos), unidades en mm y avisa si lleva roscas, insertos metálicos o partes móviles.</p>
-        </article>
+    <!-- RUTA A: MAKERWORLD -->
+    <section id="ruta-makerworld" class="section infographic-panel is-active">
+      <div class="infographic-header">
+        <span class="tag">Ruta MakerWorld</span>
+        <h2>Checklist rápido para modelos de MakerWorld</h2>
+        <p>Si ya descargaste un perfil de la comunidad, estos 4 pasos nos ahorran retrabajos.</p>
       </div>
 
-      <div class="cta-actions" style="margin-top: 2rem;">
-        <a class="btn-primary" href="https://wa.me/524423233110" target="_blank" rel="noopener">Enviar archivo por WhatsApp</a>
+      <ol class="infographic-flow">
+        <li class="flow-node reveal">
+          <div class="flow-num">01</div>
+          <div class="flow-body">
+            <h3>Comparte el enlace o el .3MF</h3>
+            <p>Ideal enviar el <strong>.3MF</strong> tal como viene (o el link del modelo) indicando qué <em>print profile</em> quieres.</p>
+          </div>
+        </li>
+        <li class="flow-node reveal">
+          <div class="flow-num">02</div>
+          <div class="flow-body">
+            <h3>Boquilla y altura de capa</h3>
+            <p>Confirma si el diseño pide <strong>0.4 mm</strong> estándar o detalle fino, y avisa si aceptas ajustar altura de capa por tiempos.</p>
+          </div>
+        </li>
+        <li class="flow-node reveal">
+          <div class="flow-num">03</div>
+          <div class="flow-body">
+            <h3>Colores y filamentos</h3>
+            <p>Dinos cuántos tonos lleva y si prefieres equivalentes en <strong>PLA / PLA Pro</strong> o tus colores de referencia.</p>
+          </div>
+        </li>
+        <li class="flow-node reveal">
+          <div class="flow-num">04</div>
+          <div class="flow-body">
+            <h3>Piezas móviles o multimaterial</h3>
+            <p>Avisa si es <em>print-in-place</em>, bisagra o lleva AMS/cambios de color para revisar purgas y costo.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- RUTA B: OTRO SOFTWARE -->
+    <section id="ruta-software" class="section infographic-panel">
+      <div class="infographic-header">
+        <span class="tag">Ruta CAD / Modelado</span>
+        <h2>Infografía técnica para archivos de otro software</h2>
+        <p>Si exportaste desde CAD o escultura 3D, revisa estos parámetros clave antes de enviarlo.</p>
+      </div>
+
+      <ol class="infographic-flow">
+        <li class="flow-node reveal">
+          <div class="flow-num">01</div>
+          <div class="flow-body">
+            <h3>Extensiones y unidades</h3>
+            <p>Preferimos <strong>.3MF</strong> o <strong>.STEP</strong> (para ajustes geométricos); <strong>.STL</strong> funciona bien exportado en <strong>milímetros (mm)</strong>.</p>
+          </div>
+        </li>
+        <li class="flow-node reveal">
+          <div class="flow-num">02</div>
+          <div class="flow-body">
+            <h3>Malla cerrada y espesores</h3>
+            <p>Verifica que no haya caras invertidas ni huecos; cuida paredes delgadas y avisa si lleva roscas o insertos.</p>
+          </div>
+        </li>
+        <li class="flow-node reveal">
+          <div class="flow-num">03</div>
+          <div class="flow-body">
+            <h3>Altura de capa y relleno</h3>
+            <p><strong>0.20 mm</strong> equilibrado (0.12–0.16 mm detalle). Relleno: <strong>15–20%</strong> decorativo, <strong>30–50%</strong> funcional, <strong>80–100%</strong> carga alta.</p>
+          </div>
+        </li>
+        <li class="flow-node reveal">
+          <div class="flow-num">04</div>
+          <div class="flow-body">
+            <h3>Tolerancias de ensamble</h3>
+            <p>Deja <strong>0.2–0.4 mm</strong> de holgura en piezas que embonan y cuéntanos cómo se va a usar la pieza.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="cta-actions">
+        <a class="btn-primary" href="https://wa.me/524423233110" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
         <a class="btn-secondary" href="index.html#servicios">Volver a servicios</a>
       </div>
     </section>
@@ -74,5 +136,28 @@
   </footer>
 
   <script src="main.js"></script>
+  <script>
+    const buttons = document.querySelectorAll('.route-btn');
+    const panels = {
+      makerworld: document.getElementById('ruta-makerworld'),
+      software: document.getElementById('ruta-software')
+    };
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const route = btn.dataset.route;
+
+        buttons.forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-selected', String(active));
+        });
+
+        Object.entries(panels).forEach(([key, panel]) => {
+          panel.classList.toggle('is-active', key === route);
+        });
+      });
+    });
+  </script>
 </body>
 </html>

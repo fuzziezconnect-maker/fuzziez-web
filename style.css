@@ -317,3 +317,7 @@ h2 {
 .catalog-grid {
   margin-top: 0;
 }
+.service-media:not(.alt) {
+  background: var(--pink);
+  color: var(--navy);
+}

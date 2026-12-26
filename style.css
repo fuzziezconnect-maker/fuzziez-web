@@ -278,7 +278,7 @@ h2 {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 75%; /* Baja el recorte para mostrar mejor los llaveros */
+  object-position: center 50%; /* Baja el recorte para mostrar mejor los llaveros */
   display: block;
 }
 

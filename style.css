@@ -573,7 +573,7 @@ h2 {
 }
 /* Más aire entre el título y el párrafo del hero */
 .hero h1 {
-  margin-bottom: 1.65rem;
+  margin-bottom: 3rem;
   line-height: 1.08;
 }
 

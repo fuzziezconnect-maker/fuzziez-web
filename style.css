@@ -528,3 +528,13 @@ h2 {
   .reveal { opacity: 1; transform: none; transition: none; }
   html { scroll-behavior: auto; }
 }
+/* Compactar secciones en catálogo / páginas con hero corto */
+main > .section.hero {
+  min-height: auto;
+  padding-top: 2.25rem;
+  padding-bottom: 1.25rem;
+}
+
+main > .section.hero + .section {
+  padding-top: 1.25rem;
+}

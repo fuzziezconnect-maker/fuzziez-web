@@ -457,3 +457,19 @@ h2 {
 .catalog-page .section.hero .lead {
   margin-bottom: 1.5rem;
 }
+.poster-grid-6 {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.poster-sand {
+  background: var(--sand, #ede6dc);
+}
+
+.poster-pink {
+  background: var(--pink, #f4b8cb);
+}
+
+.poster-alert {
+  background: var(--cream, #fdf9f4);
+  border: 2px solid var(--coral, #e97c7c);
+}

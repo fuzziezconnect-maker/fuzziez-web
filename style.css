@@ -538,3 +538,15 @@ main > .section.hero {
 main > .section.hero + .section {
   padding-top: 1.25rem;
 }
+/* Pegar hasta el FINAL de style.css */
+.catalog-page .section.hero,
+main .section.hero:first-child {
+  min-height: auto;
+  padding-top: 2rem;
+  padding-bottom: 0.75rem;
+}
+
+.catalog-page .section.hero + .section,
+main .section.hero:first-child + .section {
+  padding-top: 1rem;
+}

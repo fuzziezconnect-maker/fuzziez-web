@@ -102,7 +102,10 @@ h2 {
   flex-direction: column;
   gap: 1.15rem;
   padding-top: 2.5rem;
-  padding-bottom: 2.75rem;
+  padding-bottom: 1.25rem;
+}
+.catalog-page .section + .section {
+  padding-top: 1.25rem;
 }
 
 /* Grid de historia / pasos */

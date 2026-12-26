@@ -571,3 +571,15 @@ h2 {
 .hero .cta-actions {
   margin-top: 2rem; /* súbelo a 2.5rem o 3rem si lo quieres más abajo */
 }
+/* Más aire entre el título y el párrafo del hero */
+.hero h1 {
+  margin-bottom: 1.65rem;
+  line-height: 1.08;
+}
+
+.hero p,
+.hero .lead {
+  margin-top: 0;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}

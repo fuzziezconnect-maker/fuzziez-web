@@ -434,10 +434,11 @@ h2 {
   padding: 1.35rem;
   display: flex;
   flex-direction: column;
-  gap: 0.65rem;
+  gap: 0.45rem;
   color: var(--navy);
   background: var(--sand);
   min-width: 0;
+  justify-content: flex-start; /* evita que el contenido se estire raro */
 }
 
 .poster-pla, .poster-sand { background: var(--sand); }
@@ -461,15 +462,15 @@ h2 {
   flex-shrink: 0;
 }
 
-.poster-item h3 { margin: 0; font-size: 1.08rem; }
-.poster-item p { margin: 0; font-size: 0.95rem; line-height: 1.55; }
+.poster-item h3 { margin: 0; font-size: 1.08rem; line-height: 1.25; }
+.poster-item p { margin: 0; font-size: 0.95rem; line-height: 1.48; }
 
 .poster-pills {
   display: flex;
   flex-wrap: wrap;
   gap: 0.45rem;
-  margin-top: auto;
-  padding-top: 0.35rem;
+  margin-top: 0.35rem; /* en vez de auto, para que no "floten" lejos del texto */
+  padding-top: 0;
 }
 
 .poster-pills span {

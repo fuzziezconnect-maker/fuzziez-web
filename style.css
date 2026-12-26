@@ -473,3 +473,96 @@ h2 {
   background: var(--cream, #fdf9f4);
   border: 2px solid var(--coral, #e97c7c);
 }
+/* Fix definitivo para el póster de guia-archivos.html */
+.poster-section .poster-card {
+  background: var(--navy, #1d2939) !important;
+  color: var(--cream, #fdf9f4) !important;
+  border-radius: 26px !important;
+  padding: 2rem !important;
+  box-shadow: 0 16px 36px rgba(29, 41, 57, 0.14) !important;
+  overflow: hidden;
+}
+
+.poster-section .poster-top h2,
+.poster-section .poster-top p {
+  color: var(--cream, #fdf9f4) !important;
+}
+
+.poster-section .poster-grid,
+.poster-section .poster-grid-6 {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 1.15rem !important;
+  align-items: stretch;
+}
+
+@media (max-width: 900px) {
+  .poster-section .poster-grid,
+  .poster-section .poster-grid-6 {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .poster-section .poster-grid,
+  .poster-section .poster-grid-6 {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.poster-section .poster-item {
+  background: var(--sand, #ede6dc);
+  color: var(--navy, #1d2939) !important;
+  border-radius: 20px !important;
+  padding: 1.35rem !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 0.65rem !important;
+  min-width: 0;
+}
+
+.poster-section .poster-pla,
+.poster-section .poster-sand {
+  background: var(--sand, #ede6dc) !important;
+}
+
+.poster-section .poster-petg,
+.poster-section .poster-pink {
+  background: var(--pink, #f4b8cb) !important;
+}
+
+.poster-section .poster-alert {
+  background: var(--cream, #fdf9f4) !important;
+  border: 2px solid var(--coral, #e97c7c) !important;
+}
+
+.poster-section .poster-num {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 0.9rem;
+  background: var(--navy, #1d2939) !important;
+  color: var(--cream, #fdf9f4) !important;
+  flex-shrink: 0;
+}
+
+.poster-section .poster-pills {
+  display: flex !important;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: auto;
+  padding-top: 0.35rem;
+}
+
+.poster-section .poster-pills span {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.28rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.78) !important;
+  color: var(--navy, #1d2939) !important;
+}

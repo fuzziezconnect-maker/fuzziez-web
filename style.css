@@ -332,3 +332,128 @@ h2 {
 .catalog-page .section.hero {
   padding-bottom: 2.75rem;
 }
+/* Selector de ruta en guía de archivos */
+.route-switch {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin-top: 1.75rem;
+}
+
+.route-btn {
+  text-align: left;
+  background: var(--sand, #ede6dc);
+  border: 2px solid transparent;
+  border-radius: 20px;
+  padding: 1.15rem 1.25rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-family: inherit;
+  transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+}
+
+.route-btn strong {
+  font-size: 1.05rem;
+  color: var(--navy, #1d2939);
+}
+
+.route-btn small {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.route-badge {
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(29, 41, 57, 0.08);
+}
+
+.route-btn.is-active {
+  background: #fff;
+  border-color: var(--coral, #e97c7c);
+  transform: translateY(-2px);
+}
+
+/* Infografía vertical conectada */
+.infographic-panel {
+  display: none;
+  padding-top: 1.25rem;
+}
+
+.infographic-panel.is-active {
+  display: block;
+}
+
+.infographic-header {
+  margin-bottom: 1.75rem;
+}
+
+.infographic-flow {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  position: relative;
+  display: grid;
+  gap: 1rem;
+}
+
+.infographic-flow::before {
+  content: "";
+  position: absolute;
+  left: 23px;
+  top: 24px;
+  bottom: 24px;
+  width: 3px;
+  background: var(--pink, #f4b8cb);
+  border-radius: 999px;
+}
+
+.flow-node {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 1rem;
+  align-items: start;
+  position: relative;
+}
+
+.flow-num {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--navy, #1d2939);
+  color: var(--cream, #fdf9f4);
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  z-index: 1;
+}
+
+.flow-body {
+  background: var(--sand, #ede6dc);
+  border-radius: 18px;
+  padding: 1rem 1.25rem;
+}
+
+.flow-body h3 {
+  margin: 0 0 0.35rem;
+}
+
+.flow-body p {
+  margin: 0;
+}
+
+/* Respiro extra en hero de páginas secundarias */
+.catalog-page .section.hero h1 {
+  margin-bottom: 1.15rem;
+}
+
+.catalog-page .section.hero .lead {
+  margin-bottom: 1.5rem;
+}

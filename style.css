@@ -550,3 +550,9 @@ main .section.hero:first-child {
 main .section.hero:first-child + .section {
   padding-top: 1rem;
 }
+.card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  height: auto;
+}
